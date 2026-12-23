@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNEAKER STORE | კატალოგი</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">KICKS</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">კატალოგი</a>
+        <a href="about.html">ჩვენ შესახებ</a>
+        <a href="cart.html" class="cart-badge-link">კალათა (<span class="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="hero-slider">
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1400&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+          <h1>P448 &amp; LIMITED SNEAKERS</h1>
+          <p>იტალიური დიზაინი და ქუჩის კულტურა — შეარჩიე შენი ზომა</p>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+          <h1>NEW SEASON 2026</h1>
+          <p>პრომოკოდი: P448SALE — მიიღე 15% ფასდაკლება კალათაში</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="toolbar">
+      <button id="toggle-filters-btn" class="btn-outline">ფილტრები / სორტირება</button>
+      <span id="results-count">იტვირთება...</span>
+    </div>
+
+    <section id="filters-panel" class="filters-panel">
+      <div class="filters-grid">
+        <div class="filter-group">
+          <label for="filter-brand">ბრენდი</label>
+          <select id="filter-brand">
+            <option value="all">ყველა ბრენდი</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-color">ფერი</label>
+          <select id="filter-color">
+            <option value="all">ყველა ფერი</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-size">ზომა (მარაგში)</label>
+          <select id="filter-size">
+            <option value="all">ყველა ზომა</option>
+            <option value="38">EU 38</option>
+            <option value="39">EU 39</option>
+            <option value="40">EU 40</option>
+            <option value="41">EU 41</option>
+            <option value="42">EU 42</option>
+            <option value="43">EU 43</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-price">მაქს. ფასი: <span id="price-value">$500</span></label>
+          <input type="range" id="filter-price" min="50" max="500" step="10" value="500" />
+        </div>
+        <div class="filter-group">
+          <label for="sort-price">სორტირება</label>
+          <select id="sort-price">
+            <option value="default">სტანდარტული</option>
+            <option value="asc">ფასი: ზრდადობით</option>
+            <option value="desc">ფასი: კლებადობით</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <button id="reset-filters-btn" class="btn-outline" style="width:100%;">გასუფთავება</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="product-grid" class="product-grid"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast-notification" class="toast"></div>
+
+  <footer>
+    <p>&copy; 2026 KICKS — აბუთიძე საბა (BNSEC29-1)</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/jQueryEffects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

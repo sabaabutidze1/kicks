@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "brand": "P448",
+    "name": "John Low White Glitter",
+    "price": 298,
+    "color": "White",
+    "category": "Casual",
+    "description": "იტალიური ხელნაკეთი ტყავის ბოტასი ვერცხლისფერი დეტალებითა და რბილი რეზინის ძირით.",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 3,
+      "39": 5,
+      "40": 2,
+      "41": 0,
+      "42": 4,
+      "43": 1
+    }
+  },
+  {
+    "id": 2,
+    "brand": "Nike",
+    "name": "Air Force 1 '07",
+    "price": 115,
+    "color": "White",
+    "category": "Classic",
+    "description": "კლასიკური ქუჩის სტილის ბოტასი კომფორტული Air ბალიშითა და გამძლე ტყავის ზედაპირით.",
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 2,
+      "39": 4,
+      "40": 6,
+      "41": 5,
+      "42": 3,
+      "43": 2
+    }
+  },
+  {
+    "id": 3,
+    "brand": "Adidas",
+    "name": "Samba OG Black",
+    "price": 100,
+    "color": "Black",
+    "category": "Classic",
+    "description": "ლეგენდარული რეტრო მოდელი ზამშის დეტალებითა და კლასიკური რეზინის ძირით.",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 0,
+      "39": 3,
+      "40": 4,
+      "41": 2,
+      "42": 1,
+      "43": 0
+    }
+  },
+  {
+    "id": 4,
+    "brand": "New Balance",
+    "name": "550 Cream Green",
+    "price": 120,
+    "color": "Green",
+    "category": "Lifestyle",
+    "description": "80-იანი წლების კალათბურთის სილუეტი თანამედროვე მინიმალისტურ ფერებში.",
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 1,
+      "39": 2,
+      "40": 5,
+      "41": 4,
+      "42": 2,
+      "43": 3
+    }
+  },
+  {
+    "id": 5,
+    "brand": "P448",
+    "name": "Skate High Top Silver",
+    "price": 325,
+    "color": "Silver",
+    "category": "High-Top",
+    "description": "მაღალყელიანი პრემიუმ ბოტასი გვერდითი ელვითა და მეტალის ეფექტით.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 2,
+      "39": 1,
+      "40": 0,
+      "41": 3,
+      "42": 2,
+      "43": 1
+    }
+  },
+  {
+    "id": 6,
+    "brand": "Nike",
+    "name": "Dunk Low Retro Red",
+    "price": 115,
+    "color": "Red",
+    "category": "Skate",
+    "description": "ორიგინალური კონტრასტული ფერებით შექმნილი სკეიტბორდისა და ყოველდღიური მოდელი.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 4,
+      "39": 0,
+      "40": 3,
+      "41": 6,
+      "42": 5,
+      "43": 2
+    }
+  },
+  {
+    "id": 7,
+    "brand": "Adidas",
+    "name": "Ultraboost Light Blue",
+    "price": 190,
+    "color": "Blue",
+    "category": "Running",
+    "description": "ულტრამსუბუქი სარბენი ბოტასი მაქსიმალური ამორტიზაციითა და მსუნთქავი ქსოვილით.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 3,
+      "39": 3,
+      "40": 2,
+      "41": 1,
+      "42": 4,
+      "43": 4
+    }
+  },
+  {
+    "id": 8,
+    "brand": "Puma",
+    "name": "Suede Classic Black",
+    "price": 75,
+    "color": "Black",
+    "category": "Classic",
+    "description": "ხელმისაწვდომი და დახვეწილი ზამშის ბოტასი ყოველდღიური მოხმარებისთვის.",
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 5,
+      "39": 4,
+      "40": 4,
+      "41": 3,
+      "42": 2,
+      "43": 0
+    }
+  },
+  {
+    "id": 9,
+    "brand": "New Balance",
+    "name": "990v6 Grey",
+    "price": 200,
+    "color": "Grey",
+    "category": "Running",
+    "description": "პრემიუმ ხარისხის ზამშისა და ბადის კომბინაცია შეუდარებელი კომფორტისთვის.",
+    "image": "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 1,
+      "39": 2,
+      "40": 2,
+      "41": 2,
+      "42": 3,
+      "43": 1
+    }
+  },
+  {
+    "id": 10,
+    "brand": "P448",
+    "name": "Jack Black Leather",
+    "price": 275,
+    "color": "Black",
+    "category": "Casual",
+    "description": "დახვეწილი შავი ტყავის მოდელი მინიმალისტური პერფორაციით.",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 0,
+      "39": 2,
+      "40": 3,
+      "41": 1,
+      "42": 0,
+      "43": 2
+    }
+  },
+  {
+    "id": 11,
+    "brand": "Nike",
+    "name": "Air Max 90 Volt",
+    "price": 130,
+    "color": "Green",
+    "category": "Running",
+    "description": "გამორჩეული დიზაინი ხილული Air ბალიშით და თანამედროვე ფერადი აქცენტებით.",
+    "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 2,
+      "39": 4,
+      "40": 1,
+      "41": 3,
+      "42": 5,
+      "43": 1
+    }
+  },
+  {
+    "id": 12,
+    "brand": "Adidas",
+    "name": "Gazelle Bold Red",
+    "price": 120,
+    "color": "Red",
+    "category": "Lifestyle",
+    "description": "სამმაგი პლატფორმის ძირი და ნათელი წითელი ზამში გამორჩეული სტილისთვის.",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 3,
+      "39": 5,
+      "40": 2,
+      "41": 0,
+      "42": 1,
+      "43": 0
+    }
+  },
+  {
+    "id": 13,
+    "brand": "Puma",
+    "name": "RS-X Reinvention",
+    "price": 110,
+    "color": "Blue",
+    "category": "Lifestyle",
+    "description": "მასიური სილუეტი რეტრო სტილის და თანამედროვე ტექნოლოგიის შერწყმით.",
+    "image": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 1,
+      "39": 3,
+      "40": 4,
+      "41": 4,
+      "42": 3,
+      "43": 2
+    }
+  },
+  {
+    "id": 14,
+    "brand": "New Balance",
+    "name": "2002R Protection Pack",
+    "price": 160,
+    "color": "Grey",
+    "category": "Lifestyle",
+    "description": "უნიკალური დაუმუშავებელი ზამშის ეფექტით შექმნილი პოპულარული მოდელი.",
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 2,
+      "39": 1,
+      "40": 3,
+      "41": 2,
+      "42": 1,
+      "43": 1
+    }
+  },
+  {
+    "id": 15,
+    "brand": "Nike",
+    "name": "Jordan 1 Mid Chicago",
+    "price": 125,
+    "color": "Red",
+    "category": "High-Top",
+    "description": "ლეგენდარული კალათბურთის სილუეტი წითელი, თეთრი და შავი ტყავის კომბინაციით.",
+    "image": "https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 0,
+      "39": 2,
+      "40": 4,
+      "41": 5,
+      "42": 3,
+      "43": 2
+    }
+  },
+  {
+    "id": 16,
+    "brand": "P448",
+    "name": "Thea Platform White",
+    "price": 310,
+    "color": "White",
+    "category": "Casual",
+    "description": "მაღალი პლატფორმის ძირით და დახვეწილი იტალიური ტყავით შექმნილი მოდელი.",
+    "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=600&q=80",
+    "stock": {
+      "38": 4,
+      "39": 3,
+      "40": 2,
+      "41": 1,
+      "42": 0,
+      "43": 0
+    }
+  }
+]

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNEAKER STORE | კალათა და შეკვეთა</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">KICKS</a>
+      <nav class="nav-links">
+        <a href="index.html">კატალოგი</a>
+        <a href="about.html">ჩვენ შესახებ</a>
+        <a href="cart.html" class="cart-badge-link active">კალათა (<span class="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 style="margin-top: 24px;">თქვენი კალათა</h1>
+    <div class="cart-layout">
+      <div id="cart-items-container"></div>
+
+      <div>
+        <div class="summary-card">
+          <h3>შეკვეთის შეჯამება</h3>
+          <div class="summary-row">
+            <span>ჯამი:</span>
+            <span id="summary-subtotal">$0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>ფასდაკლება:</span>
+            <span id="summary-discount">-$0.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>სულ გადასახდელი:</span>
+            <span id="summary-total">$0.00</span>
+          </div>
+          <div class="promo-box">
+            <input type="text" id="promo-input" placeholder="პრომოკოდი (მაგ: P448SALE)" />
+            <button id="apply-promo-btn" class="btn-outline">გამოყენება</button>
+          </div>
+        </div>
+
+        <div class="checkout-card">
+          <h3>შეკვეთის გაფორმება</h3>
+          <form id="checkout-form" novalidate>
+            <div class="form-group">
+              <label for="fullName">სახელი და გვარი</label>
+              <input type="text" id="fullName" placeholder="მაგ: საბა აბუთიძე" />
+              <span id="err-name" class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">ტელეფონი</label>
+              <input type="tel" id="phone" placeholder="+995 555 123 456" />
+              <span id="err-phone" class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">ელფოსტა</label>
+              <input type="email" id="email" placeholder="example@mail.com" />
+              <span id="err-email" class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="address">მისამართი</label>
+              <textarea id="address" rows="2" placeholder="ქალაქი, ქუჩა, ბინა"></textarea>
+              <span id="err-address" class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;">შეკვეთის დადასტურება</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast-notification" class="toast"></div>
+
+  <footer>
+    <p>&copy; 2026 KICKS — აბუთიძე საბა (BNSEC29-1)</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/jQueryEffects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
